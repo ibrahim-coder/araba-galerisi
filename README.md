@@ -10,3 +10,6 @@ PHP ve MySQL ile araba galerisi: kayıt, giriş, araba ekleme, listeleme ve silm
 
 ## Güvenlik
 Veritabanı şifresi `ayarlar.php` içindedir ve `.gitignore` sayesinde depoya gönderilmez.
+Canlı site: https://ibrahimaydemir.free.nf/galeri/index.php
+
+![Depo](ekran.png)
